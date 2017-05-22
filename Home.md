@@ -14,7 +14,9 @@
 * **What surprised you?**: Can include a travis banner.
 
 ## Iteration 3 Code Review
-*  
+* **What went well?**: TODO
+* **What would you like to improve or do differently?**: TODO
+* **What surprised you?**: TODO
 
 ## Iteration 4 Continuous Integration
 * **What went well?**: Their feedback and the system of pull requests
