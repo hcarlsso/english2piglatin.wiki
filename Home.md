@@ -2,18 +2,13 @@
 
 ## Iteration 1
 
-### background expertise on version control systems?
+* **background expertise on version control systems?**: We have both worked on version control systems before.
+* **What tasks were easy?**: Setup the github repo.
+* **Were there problems that were difficult to sort out?**: If we should use java or python.
+* **What surprised you?**: Inconsistency of the English language.
 
-We have both worked on version control systems before.
+## Iteration 2
 
-### What tasks were easy?
-
-Setup the github repo.
-
-### Were there problems that were difficult to sort out?
-
-If we should use java or python
-
-### What surprised you?
-
-Inconsistency of the English language.
+* **What went well?**: Travis building, went smooth.
+* **What would you like to improve or do differently?**: We could have done a better design.
+* **What surprised you?**: Can include a travis banner.
